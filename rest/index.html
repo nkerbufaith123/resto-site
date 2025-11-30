@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taste Haven Restaurant</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo"> Nkerbu'sTaste Haven</h1>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#payment">Payment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- HOME / MENU SECTION -->
+  <section id="home" class="hero">
+    <h2>Welcome to  NKERBU's TASTE HAVEN</h2>
+    <p>Welcome to Nkerbu's Taste Haven, your ultimate destination for delicious African, South African, and Western cuisines — freshly prepared with love and passion. 
+      We serve the finest home-style meals made from organic ingredients,
+       delivering the rich taste of tradition and modern culinary creativity on one plate.
+whether you’re craving spicy African delicacies, smoky South African grills,
+ or comforting Western favorites,
+  Nkerbu’s Taste Haven promises a dining experience that satisfies every craving.</p>
+  </section>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-category">
+      <h3>African Dishes</h3>
+      <div class="menu-items">
+        <div class="item">
+          <img src="jeff.jfif" alt="Jollof Rice">
+          <h4>Jollof Rice</h4>
+          <p>Spicy rice cooked with tomato sauce and chicken.</p>
+        </div>
+        <div class="item">
+          <img src="egg.jfif" alt="Fufu & Egusi">
+          <h4>Fufu & Egusi Soup</h4>
+          <p>Classic West African soup with melon seeds & meat.</p>
+        </div>
+        <div class="item">
+          <img src="kati.jfif" alt="kati kati">
+          <h4>kati-kati</h4>
+          <p>Classic West African food directly from the heart to the stomach.</p>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>South African Dishes</h3>
+      <div class="menu-items">
+        <div class="item">
+          <img src="boti.jfif" alt="Bobotie">
+          <h4>Bobotie</h4>
+          <p>Spiced minced meat baked with egg topping.</p>
+        </div>
+        <div class="item">
+          <img src="met.jfif" alt="Braai Meat">
+          <h4>Braai Meat</h4>
+          <p>Traditional grilled meat served with chakalaka.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Western Dishes</h3>
+      <div class="menu-items">
+        <div class="item">
+          <img src="stk.jfif" alt="Steak & Fries">
+          <h4>Steak & Fries</h4>
+          <p>Grilled beef steak with crispy fries.</p>
+        </div>
+        <div class="item">
+          <img src="chese.jfif" alt="Cheese Burger">
+          <h4>Cheese Burger</h4>
+          <p>Juicy beef burger topped with melted cheese.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Drinks</h3>
+      <div class="menu-items">
+        <div class="item">
+          <img src="juice.jfif" alt="Fruit Juice">
+          <h4>Fruit Juice</h4>
+          <p>Freshly squeezed natural fruit drinks.</p>
+        </div>
+        <div class="item">
+          <img src="wine.jfif" alt="Wine"> 
+          <h4>Wine & Spirits</h4>
+          <p>Collection of alcoholic and non-alcoholic beverages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER SECTION -->
+  <section id="order" class="order">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <label>Full Name:</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Choose Meal:</label>
+      <select required>
+        <option>-- Select --</option>
+        <option>Jollof Rice</option>
+        <option>Fufu & Egusi</option>
+        <option>Bobotie</option>
+        <option>Steak & Fries</option>
+      </select>
+
+      <label>Choose Drink:</label>
+      <select>
+        <option>-- Select --</option>
+        <option>Fruit Juice</option>
+        <option>Wine</option>
+        <option>Beer</option>
+      </select>
+
+      <label>Quantity:</label>
+      <input type="number" min="1" max="10" required>
+
+      <label>Delivery Address:</label>
+      <textarea placeholder="Enter your delivery address"></textarea>
+
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- PAYMENT SECTION -->
+  <section id="payment" class="payment">
+    <h2>Payment Options</h2>
+    <form id="paymentForm">
+      <label>Select Payment Method:</label>
+      <select required>
+        <option>-- Choose --</option>
+        <option>Credit/Debit Card</option>
+        <option>Mobile Money</option>
+        <option>Cash on Delivery</option>
+      </select>
+
+      <label>Card/Mobile Number:</label>
+      <input type="text" placeholder="Enter number">
+
+      <label>Amount:</label>
+      <input type="number" placeholder="Enter amount">
+
+      <button type="submit" class="btn">Make Payment</button>
+    </form>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;"> nsimiyong 2 Street, yaounde, Cameroon</p>
+    <p style="text-align:center;">+237 670 123 456</p>
+    <p style="text-align:center;"> info@Nkerbu’stastehaven.com</p>
+
+    <form id="contactForm">
+      <label>Name:</label>
+      <input type="text" placeholder="Your Name" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Your Email" required>
+
+      <label>Message:</label>
+      <textarea placeholder="Write your message here"></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nkerbu’s Taste Haven Restaurant a home to many | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
